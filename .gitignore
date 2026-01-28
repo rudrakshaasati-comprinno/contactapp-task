@@ -1,0 +1,14 @@
+# Node / Angular
+node_modules/
+dist/
+
+# Java / Spring Boot
+target/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
